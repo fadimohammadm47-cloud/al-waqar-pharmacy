@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>صيدلية الوقار</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f5f7fa;
+  margin: 0;
+  line-height: 1.5;
+  direction: rtl;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background: #0a3d62;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+
+/* Navbar */
+nav {
+  background: #082c4d;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f1c40f;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(10,61,98,0.7), rgba(10,61,98,0.7)),
+  url("https://images.unsplash.com/photo-1587854692152-cbe660dbde88");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 60px 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Layout */
+.flex {
+  display: flex;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  text-align: center; /* 🔥 مهم */
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+/* Typography */
+h1 { font-size: 26px; }
+
+h2 {
+  font-size: 22px;
+  color: #1e5f8b; /* 🔥 لون أوضح */
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+p { 
+  color: #444; /* أوضح */
+  text-align: center;
+}
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+li {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Button */
+button {
+  background: #1e5f8b; /* 🔥 أوضح */
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #145374;
+}
+
+/* Animation */
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity:0; transform: translateY(15px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+/* Footer */
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* WhatsApp */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .flex {
+    flex-direction: column;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="fade-in">
+  <h1>صيدلية الوقار 💊</h1>
+  <p>رعاية صحية موثوقة</p>
+</header>
+
+<nav class="fade-in">
+  <a href="#">الرئيسية</a>
+  <a href="#">الأقسام</a>
+  <a href="#">تواصل معنا</a>
+</nav>
+
+<section class="hero fade-in">
+  <h2>صحتك أولويتنا 💊</h2>
+  <p>نوفر لك أفضل الأدوية والخدمات الطبية بسرعة وثقة</p>
+  <button>اطلب الآن</button>
+</section>
+
+<div class="flex fade-in mt-2">
+
+  <section class="card">
+    <h2>لماذا تختارنا؟</h2>
+    <ul>
+      <li>💊 منتجات أصلية</li>
+      <li>⚡ خدمة سريعة</li>
+      <li>👨‍⚕️ استشارات طبية</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>كيف تطلب؟</h2>
+    <ol>
+      <li>📦 اختيار الدواء</li>
+      <li>📞 التواصل معنا</li>
+      <li>✅ تأكيد الطلب</li>
+    </ol>
+  </section>
+
+</div>
+
+<section class="card fade-in mt-2">
+  <h2>أقسام الصيدلية</h2>
+  <ul>
+    <li>💊 أدوية</li>
+    <li>💉 فيتامينات</li>
+    <li>🧴 عناية بالبشرة</li>
+    <li>👶مستلزمات الأطفال</li>
+  </ul>
+</section>
+
+<section class="card fade-in mt-2">
+  <h2>تواصل معنا</h2>
+  <button>اطلب الآن</button>
+</section>
+
+<footer class="fade-in mt-2">
+  <p>© صيدلية الوقار</p>
+</footer>
+
+</div>
+
+<a href="https://wa.me/962779616360" target="_blank" class="whatsapp">
+💬
+</a>
+
+</body>
+</html>
